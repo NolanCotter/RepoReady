@@ -1,0 +1,5 @@
+expected_branch = "main"
+tag_prefix = "v"
+large_file_bytes = 10485760
+
+[suppressions]

@@ -1,0 +1,8 @@
+version: 2
+builds:
+  - main: ./cmd/repoready
+    binary: repoready
+archives:
+  - format: tar.gz
+checksum:
+  name_template: checksums.txt

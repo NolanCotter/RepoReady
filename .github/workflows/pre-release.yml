@@ -1,0 +1,13 @@
+name: Pre-release validation
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+      - run: go run ./cmd/repoready release-check --version "${GITHUB_REF_NAME#v}"
