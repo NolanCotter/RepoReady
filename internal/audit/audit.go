@@ -15,7 +15,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/repoready/repoready/internal/config"
+	"github.com/NolanCotter/RepoReady/internal/config"
 )
 
 type Options struct {

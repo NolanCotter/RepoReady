@@ -6,7 +6,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/repoready/repoready/internal/audit"
+	"github.com/NolanCotter/RepoReady/internal/audit"
 )
 
 func Write(w io.Writer, format string, r audit.Result) error {

@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/repoready/repoready/internal/audit"
-	"github.com/repoready/repoready/internal/output"
+	"github.com/NolanCotter/RepoReady/internal/audit"
+	"github.com/NolanCotter/RepoReady/internal/output"
 )
 
 const version = "0.1.0"
